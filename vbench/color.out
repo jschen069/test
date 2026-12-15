@@ -1,0 +1,465 @@
+[W1215 02:58:49.955319360 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-15 02:58:56,974] [ais_bench] [[32mINFO[0m] VBench eval: videos_path=/home/g30024983/shangfei/vebench-result-1214, device=npu, dimensions=1, output_dir=outputs/default/20261215_025544/results/vbench_eval
+2026-12-15 02:58:56,974 - vbench.utils - INFO - [32m[Local Mode][0m Working in local mode, please make sure that the pre-trained model has been fully downloaded.
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a red umbrella-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a red umbrella-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a red umbrella-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a red umbrella-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a green clock-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a green clock-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a green clock-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a green clock-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a white clock-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a white clock-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a white clock-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a white clock-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an orange vase-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an orange vase-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an orange vase-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an orange vase-4.mp4
+Evaluation temporary meta data saved to outputs/default/20261215_025544/results/vbench_eval/vbench_color_full_info.json
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 256, in <module>
+[rank0]:     raise e
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 253, in <module>
+[rank0]:     task.run(task_state_manager)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 188, in run
+[rank0]:     raw_results = vbench.evaluate(
+[rank0]:                   ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 210, in evaluate
+[rank0]:     results = evaluate_func(cur_full_info_path, self.device, submodules_list, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/color.py", line 113, in compute_color
+[rank0]:     dense_caption_model.initialize_model(**submodules_dict)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_model.py", line 14, in initialize_model
+[rank0]:     self.demo = init_demo(self.device, model_weight=model_weight)
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/image_dense_captions.py", line 109, in init_demo
+[rank0]:     demo = VisualizationDemo(cfg)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/predictor.py", line 102, in __init__
+[rank0]:     self.predictor = SingleDefaultPredictor(cfg)
+[rank0]:                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/engine/defaults.py", line 282, in __init__
+[rank0]:     self.model = build_model(self.cfg)
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/build.py", line 22, in build_model
+[rank0]:     model = META_ARCH_REGISTRY.get(meta_arch)(cfg)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 189, in wrapped
+[rank0]:     explicit_args = _get_args_from_config(from_config_func, *args, **kwargs)
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 245, in _get_args_from_config
+[rank0]:     ret = from_config_func(*args, **kwargs)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/meta_arch/grit.py", line 20, in from_config
+[rank0]:     ret = super().from_config(cfg)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/rcnn.py", line 76, in from_config
+[rank0]:     "roi_heads": build_roi_heads(cfg, backbone.output_shape()),
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/roi_heads/roi_heads.py", line 43, in build_roi_heads
+[rank0]:     return ROI_HEADS_REGISTRY.get(name)(cfg, input_shape)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 190, in wrapped
+[rank0]:     init_func(self, **explicit_args)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/roi_heads/grit_roi_heads.py", line 59, in __init__
+[rank0]:     tokenizer = BertTokenizer.from_pretrained(
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2197, in from_pretrained
+[rank0]:     raise EnvironmentError(
+[rank0]: OSError: Can't load tokenizer for '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased' is the correct path to a directory containing all relevant files for a BertTokenizer tokenizer.
+[2026-12-15 02:59:06,019] [ais_bench] [[33mWARNING[0m] Task state is error, exit loop
+[ERROR] 2026-12-15-02:59:06 (PID:12636, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+
+
+
+human
+
+
+[W1215 03:00:55.378761540 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-15 03:01:06,368] [ais_bench] [[32mINFO[0m] VBench eval: videos_path=/home/g30024983/shangfei/vebench-result-1214, device=npu, dimensions=1, output_dir=outputs/default/20261215_025544/results/vbench_eval
+2026-12-15 03:01:06,368 - vbench.utils - INFO - [32m[Local Mode][0m Working in local mode, please make sure that the pre-trained model has been fully downloaded.
+/usr/local/python3.12.13/lib/python3.12/site-packages/clip/clip.py:6: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import packaging
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is riding a bike-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is riding a bike-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is riding a bike-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is riding a bike-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is giving or receiving award-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is giving or receiving award-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is giving or receiving award-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is giving or receiving award-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is grooming dog-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is grooming dog-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is grooming dog-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is grooming dog-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is doing aerobics-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is doing aerobics-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is doing aerobics-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is doing aerobics-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is milking cow-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is milking cow-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is milking cow-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: A person is milking cow-4.mp4
+Evaluation temporary meta data saved to outputs/default/20261215_025544/results/vbench_eval/vbench_human_action_full_info.json
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 205, in evaluate
+[rank0]:     dimension_module = importlib.import_module(f'vbench.{dimension}')
+[rank0]:                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/importlib/__init__.py", line 90, in import_module
+[rank0]:     return _bootstrap._gcd_import(name[level:], package, level)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+[rank0]:   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+[rank0]:   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+[rank0]:   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+[rank0]:   File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+[rank0]:   File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/human_action.py", line 10, in <module>
+[rank0]:     from vbench.third_party.umt.datasets.video_transforms import (
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/umt/datasets/__init__.py", line 1, in <module>
+[rank0]:     from .build import build_dataset, build_pretraining_dataset
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/umt/datasets/build.py", line 6, in <module>
+[rank0]:     from .kinetics import VideoClsDataset
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/umt/datasets/kinetics.py", line 5, in <module>
+[rank0]:     from numpy.lib.function_base import disp
+[rank0]: ModuleNotFoundError: No module named 'numpy.lib.function_base'
+
+[rank0]: During handling of the above exception, another exception occurred:
+
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 256, in <module>
+[rank0]:     raise e
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 253, in <module>
+[rank0]:     task.run(task_state_manager)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 188, in run
+[rank0]:     raw_results = vbench.evaluate(
+[rank0]:                   ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 208, in evaluate
+[rank0]:     raise NotImplementedError(f'UnImplemented dimension {dimension}!, {e}')
+[rank0]: NotImplementedError: UnImplemented dimension human_action!, No module named 'numpy.lib.function_base'
+[2026-12-15 03:01:08,379] [ais_bench] [[33mWARNING[0m] Task state is error, exit loop
+[ERROR] 2026-12-15-03:01:08 (PID:12911, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+
+
+
+multi
+
+
+[W1215 02:58:26.239167090 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-15 02:58:33,256] [ais_bench] [[32mINFO[0m] VBench eval: videos_path=/home/g30024983/shangfei/vebench-result-1214, device=npu, dimensions=1, output_dir=outputs/default/20261215_025544/results/vbench_eval
+2026-12-15 02:58:33,257 - vbench.utils - INFO - [32m[Local Mode][0m Working in local mode, please make sure that the pre-trained model has been fully downloaded.
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a zebra and a giraffe-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a zebra and a giraffe-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a zebra and a giraffe-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a zebra and a giraffe-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear and a frisbee-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear and a frisbee-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear and a frisbee-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear and a frisbee-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a snowboard and a sports ball-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a snowboard and a sports ball-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a snowboard and a sports ball-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a snowboard and a sports ball-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat and an airplane-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat and an airplane-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat and an airplane-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat and an airplane-4.mp4
+Evaluation temporary meta data saved to outputs/default/20261215_025544/results/vbench_eval/vbench_multiple_objects_full_info.json
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 256, in <module>
+[rank0]:     raise e
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 253, in <module>
+[rank0]:     task.run(task_state_manager)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 188, in run
+[rank0]:     raw_results = vbench.evaluate(
+[rank0]:                   ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 210, in evaluate
+[rank0]:     results = evaluate_func(cur_full_info_path, self.device, submodules_list, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/multiple_objects.py", line 92, in compute_multiple_objects
+[rank0]:     dense_caption_model.initialize_model_det(**submodules_dict)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_model.py", line 17, in initialize_model_det
+[rank0]:     self.demo = init_demo(self.device, model_weight = model_weight, task="ObjectDet")
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/image_dense_captions.py", line 109, in init_demo
+[rank0]:     demo = VisualizationDemo(cfg)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/predictor.py", line 102, in __init__
+[rank0]:     self.predictor = SingleDefaultPredictor(cfg)
+[rank0]:                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/engine/defaults.py", line 282, in __init__
+[rank0]:     self.model = build_model(self.cfg)
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/build.py", line 22, in build_model
+[rank0]:     model = META_ARCH_REGISTRY.get(meta_arch)(cfg)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 189, in wrapped
+[rank0]:     explicit_args = _get_args_from_config(from_config_func, *args, **kwargs)
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 245, in _get_args_from_config
+[rank0]:     ret = from_config_func(*args, **kwargs)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/meta_arch/grit.py", line 20, in from_config
+[rank0]:     ret = super().from_config(cfg)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/rcnn.py", line 76, in from_config
+[rank0]:     "roi_heads": build_roi_heads(cfg, backbone.output_shape()),
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/roi_heads/roi_heads.py", line 43, in build_roi_heads
+[rank0]:     return ROI_HEADS_REGISTRY.get(name)(cfg, input_shape)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 190, in wrapped
+[rank0]:     init_func(self, **explicit_args)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/roi_heads/grit_roi_heads.py", line 59, in __init__
+[rank0]:     tokenizer = BertTokenizer.from_pretrained(
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2197, in from_pretrained
+[rank0]:     raise EnvironmentError(
+[rank0]: OSError: Can't load tokenizer for '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased' is the correct path to a directory containing all relevant files for a BertTokenizer tokenizer.
+[2026-12-15 02:58:42,767] [ais_bench] [[33mWARNING[0m] Task state is error, exit loop
+[ERROR] 2026-12-15-02:58:43 (PID:12583, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+
+
+
+object
+
+
+[W1215 02:58:02.066857970 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-15 02:58:09,686] [ais_bench] [[32mINFO[0m] VBench eval: videos_path=/home/g30024983/shangfei/vebench-result-1214, device=npu, dimensions=1, output_dir=outputs/default/20261215_025544/results/vbench_eval
+2026-12-15 02:58:09,687 - vbench.utils - INFO - [32m[Local Mode][0m Working in local mode, please make sure that the pre-trained model has been fully downloaded.
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a boat-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a keyboard-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a keyboard-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a keyboard-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a keyboard-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a hair drier-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a hair drier-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a hair drier-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a hair drier-4.mp4
+Evaluation temporary meta data saved to outputs/default/20261215_025544/results/vbench_eval/vbench_object_class_full_info.json
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 256, in <module>
+[rank0]:     raise e
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 253, in <module>
+[rank0]:     task.run(task_state_manager)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 188, in run
+[rank0]:     raw_results = vbench.evaluate(
+[rank0]:                   ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 210, in evaluate
+[rank0]:     results = evaluate_func(cur_full_info_path, self.device, submodules_list, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/object_class.py", line 88, in compute_object_class
+[rank0]:     dense_caption_model.initialize_model_det(**submodules_dict)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_model.py", line 17, in initialize_model_det
+[rank0]:     self.demo = init_demo(self.device, model_weight = model_weight, task="ObjectDet")
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/image_dense_captions.py", line 109, in init_demo
+[rank0]:     demo = VisualizationDemo(cfg)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/predictor.py", line 102, in __init__
+[rank0]:     self.predictor = SingleDefaultPredictor(cfg)
+[rank0]:                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/engine/defaults.py", line 282, in __init__
+[rank0]:     self.model = build_model(self.cfg)
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/build.py", line 22, in build_model
+[rank0]:     model = META_ARCH_REGISTRY.get(meta_arch)(cfg)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 189, in wrapped
+[rank0]:     explicit_args = _get_args_from_config(from_config_func, *args, **kwargs)
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 245, in _get_args_from_config
+[rank0]:     ret = from_config_func(*args, **kwargs)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/meta_arch/grit.py", line 20, in from_config
+[rank0]:     ret = super().from_config(cfg)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/rcnn.py", line 76, in from_config
+[rank0]:     "roi_heads": build_roi_heads(cfg, backbone.output_shape()),
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/roi_heads/roi_heads.py", line 43, in build_roi_heads
+[rank0]:     return ROI_HEADS_REGISTRY.get(name)(cfg, input_shape)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 190, in wrapped
+[rank0]:     init_func(self, **explicit_args)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/roi_heads/grit_roi_heads.py", line 59, in __init__
+[rank0]:     tokenizer = BertTokenizer.from_pretrained(
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2197, in from_pretrained
+[rank0]:     raise EnvironmentError(
+[rank0]: OSError: Can't load tokenizer for '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased' is the correct path to a directory containing all relevant files for a BertTokenizer tokenizer.
+[2026-12-15 02:58:19,194] [ais_bench] [[33mWARNING[0m] Task state is error, exit loop
+[ERROR] 2026-12-15-02:58:20 (PID:12530, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+
+
+scene
+
+[W1215 02:59:37.237695310 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-15 02:59:48,481] [ais_bench] [[32mINFO[0m] VBench eval: videos_path=/home/g30024983/shangfei/vebench-result-1214, device=npu, dimensions=1, output_dir=outputs/default/20261215_025544/results/vbench_eval
+2026-12-15 02:59:48,482 - vbench.utils - INFO - [32m[Local Mode][0m Working in local mode, please make sure that the pre-trained model has been fully downloaded.
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: campus-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: campus-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: campus-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: campus-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: carrousel-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: carrousel-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: carrousel-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: carrousel-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: kitchen-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: kitchen-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: kitchen-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: kitchen-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: pharmacy-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: pharmacy-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: pharmacy-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: pharmacy-4.mp4
+Evaluation temporary meta data saved to outputs/default/20261215_025544/results/vbench_eval/vbench_scene_full_info.json
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 256, in <module>
+[rank0]:     raise e
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 253, in <module>
+[rank0]:     task.run(task_state_manager)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 188, in run
+[rank0]:     raw_results = vbench.evaluate(
+[rank0]:                   ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 210, in evaluate
+[rank0]:     results = evaluate_func(cur_full_info_path, self.device, submodules_list, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/scene.py", line 81, in compute_scene
+[rank0]:     model = tag2text_caption(**submodules_dict)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/tag2Text/tag2text.py", line 220, in tag2text_caption
+[rank0]:     model = Tag2Text_Caption(**kwargs)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/tag2Text/tag2text.py", line 79, in __init__
+[rank0]:     self.tokenizer = init_tokenizer()   
+[rank0]:                      ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/tag2Text/tag2text.py", line 339, in init_tokenizer
+[rank0]:     tokenizer = BertTokenizer.from_pretrained(local_bert, local_files_only=True)
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2197, in from_pretrained
+[rank0]:     raise EnvironmentError(
+[rank0]: OSError: Can't load tokenizer for '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased' is the correct path to a directory containing all relevant files for a BertTokenizer tokenizer.
+[2026-12-15 02:59:54,986] [ais_bench] [[33mWARNING[0m] Task state is error, exit loop
+[ERROR] 2026-12-15-02:59:55 (PID:12741, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+
+
+
+spatial
+
+
+[W1215 02:59:12.481955670 FunctionLoader.cpp:48] Warning: LD_PRELOAD detected, FunctionLoader prefers RTLD_DEFAULT for symbol resolution. (function operator())
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-15 02:59:21,671] [ais_bench] [[32mINFO[0m] VBench eval: videos_path=/home/g30024983/shangfei/vebench-result-1214, device=npu, dimensions=1, output_dir=outputs/default/20261215_025544/results/vbench_eval
+2026-12-15 02:59:21,671 - vbench.utils - INFO - [32m[Local Mode][0m Working in local mode, please make sure that the pre-trained model has been fully downloaded.
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a fork on the right of a knife, front view-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a fork on the right of a knife, front view-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a fork on the right of a knife, front view-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a fork on the right of a knife, front view-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear on the right of a potted plant, front view-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear on the right of a potted plant, front view-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear on the right of a potted plant, front view-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a teddy bear on the right of a potted plant, front view-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an airplane on the left of a train, front view-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an airplane on the left of a train, front view-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an airplane on the left of a train, front view-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: an airplane on the left of a train, front view-4.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a skateboard on the top of a surfboard, front view-1.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a skateboard on the top of a surfboard, front view-2.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a skateboard on the top of a surfboard, front view-3.mp4
+WARNING!!! This required video is not found! Missing benchmark videos can lead to unfair evaluation result. The missing video is: a skateboard on the top of a surfboard, front view-4.mp4
+Evaluation temporary meta data saved to outputs/default/20261215_025544/results/vbench_eval/vbench_spatial_relationship_full_info.json
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 256, in <module>
+[rank0]:     raise e
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 253, in <module>
+[rank0]:     task.run(task_state_manager)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/benchmark/tasks/vbench_eval.py", line 188, in run
+[rank0]:     raw_results = vbench.evaluate(
+[rank0]:                   ^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/__init__.py", line 210, in evaluate
+[rank0]:     results = evaluate_func(cur_full_info_path, self.device, submodules_list, **kwargs)
+[rank0]:               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/spatial_relationship.py", line 160, in compute_spatial_relationship
+[rank0]:     dense_caption_model.initialize_model_det(**submodules_dict)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_model.py", line 17, in initialize_model_det
+[rank0]:     self.demo = init_demo(self.device, model_weight = model_weight, task="ObjectDet")
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/image_dense_captions.py", line 109, in init_demo
+[rank0]:     demo = VisualizationDemo(cfg)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/predictor.py", line 102, in __init__
+[rank0]:     self.predictor = SingleDefaultPredictor(cfg)
+[rank0]:                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/engine/defaults.py", line 282, in __init__
+[rank0]:     self.model = build_model(self.cfg)
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/build.py", line 22, in build_model
+[rank0]:     model = META_ARCH_REGISTRY.get(meta_arch)(cfg)
+[rank0]:             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 189, in wrapped
+[rank0]:     explicit_args = _get_args_from_config(from_config_func, *args, **kwargs)
+[rank0]:                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 245, in _get_args_from_config
+[rank0]:     ret = from_config_func(*args, **kwargs)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/meta_arch/grit.py", line 20, in from_config
+[rank0]:     ret = super().from_config(cfg)
+[rank0]:           ^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/meta_arch/rcnn.py", line 76, in from_config
+[rank0]:     "roi_heads": build_roi_heads(cfg, backbone.output_shape()),
+[rank0]:                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/modeling/roi_heads/roi_heads.py", line 43, in build_roi_heads
+[rank0]:     return ROI_HEADS_REGISTRY.get(name)(cfg, input_shape)
+[rank0]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/detectron2/detectron2/config/config.py", line 190, in wrapped
+[rank0]:     init_func(self, **explicit_args)
+[rank0]:   File "/home/g30024983/shangfei/benchmark/ais_bench/third_party/vbench/third_party/grit_src/grit/modeling/roi_heads/grit_roi_heads.py", line 59, in __init__
+[rank0]:     tokenizer = BertTokenizer.from_pretrained(
+[rank0]:                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[rank0]:   File "/usr/local/python3.12.13/lib/python3.12/site-packages/transformers/tokenization_utils_base.py", line 2197, in from_pretrained
+[rank0]:     raise EnvironmentError(
+[rank0]: OSError: Can't load tokenizer for '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure '/home/g30024983/shangfei/vbench/bert_model/bert-base-uncased' is the correct path to a directory containing all relevant files for a BertTokenizer tokenizer.
+[2026-12-15 02:59:31,182] [ais_bench] [[33mWARNING[0m] Task state is error, exit loop
+[ERROR] 2026-12-15-02:59:31 (PID:12688, Device:0, RankID:-1) ERR99999 UNKNOWN applicaiton exception
+
