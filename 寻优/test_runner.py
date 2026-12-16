@@ -21,10 +21,10 @@ import tarfile
 import time
 from datetime import datetime
 
-HOST = "80.48.25.217"
+HOST = "xx.xx.xx.xx"
 PORT = 22
 USER = "root"
-PASSWORD = "Mindagent1!2@"
+PASSWORD = "******"
 BENCH_DIR = "/vllm-workspace/vllm-ascend/benchmark"
 LOCAL_ROOT = r"D:\01_Work\agentworkspace\qwen35_test"
 TODAY = datetime.now().strftime("%Y-%m-%d")
